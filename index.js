@@ -5,4 +5,6 @@ const server =http.createServer((req,res)=>{
 })
 
 
-server.listen(3000)
+server.listen(3000,()=>{
+    console.log("server is live on port 3000")
+})
